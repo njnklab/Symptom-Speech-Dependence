@@ -1,23 +1,31 @@
-# Semantic Leakage in Speech-based Depression Prediction
+# Auditing and Attenuating Symptom-Speech Dependence in Depression Prediction
 
-> **Live website:** [https://njnklab.github.io/Semantic-Leakage/](https://njnklab.github.io/Semantic-Leakage/)
+> **Project website:** [https://njnklab.github.io/Symptom-Speech-Dependence/](https://njnklab.github.io/Symptom-Speech-Dependence/)
 
-A cue-aware audit and mitigation framework for checking whether speech-based depression prediction models rely on explicit symptom language embedded in interview audio.
+Companion website for the preprint by Xiao Xu and Xizhe Zhang. The study audits whether speech-based depression models depend on explicit symptom language and introduces CueFilter to attenuate that dependence while preserving prediction accuracy.
 
-## Figure
+## Website
 
-[![Semantic Leakage overview](public/figs/semantic-concept.jpg)](https://njnklab.github.io/Semantic-Leakage/)
+- `src/pages/index.astro`: paper content, results explorer, and page interactions
+- `src/layouts/Base.astro`: document metadata and shared layout
+- `src/styles/global.css`: responsive visual system and motion preferences
+- `public/figs/`: figures extracted from the current manuscript
+- `public/pdfs/symptom-speech-dependence.pdf`: current manuscript
 
-## Repository
+## Local development
 
-- `src/` and `public/`: paper website and static assets
-- `code/`: Cue-Aware Agent, CueFilter, experiments, and analysis scripts
+```bash
+npm ci
+npm run dev
+```
+
+Create the production site with `npm run build`. The generated `dist/` directory is deployed to GitHub Pages by `.github/workflows/deploy.yml` when `main` is updated.
 
 ## Citation
 
 ```bibtex
-@misc{xu2026semantic,
-  title = {Semantic Leakage in Speech-based Depression Prediction},
+@misc{xu2026symptomspeech,
+  title = {Auditing and Attenuating Symptom-Speech Dependence in Depression Prediction},
   author = {Xu, Xiao and Zhang, Xizhe},
   year = {2026},
   note = {Preprint submitted to IEEE Transactions on Affective Computing}

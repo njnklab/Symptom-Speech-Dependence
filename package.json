@@ -1,15 +1,13 @@
 {
-  "name": "covid-mcn-site",
+  "name": "symptom-speech-dependence-site",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Project website for Auditing and Attenuating Symptom-Speech Dependence in Depression Prediction",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview"
   },
-  "keywords": [],
-  "author": "",
+  "author": "Xiao Xu and Xizhe Zhang",
   "license": "ISC",
   "dependencies": {
     "astro": "^5.18.0"
